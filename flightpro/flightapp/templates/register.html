@@ -1,0 +1,407 @@
+<!--
+Author: W3layouts
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	
+	<style>
+		 .custom-image {
+      max-width: 100%;
+      height: 479px;
+	  position:absolute;
+	  top:50px;
+	  right:100px;
+    }
+		/* Custom CSS */
+		body {
+		  background-color: #f8f9fa;
+		}
+		.form-container {
+		  margin-top: 50px;
+		  max-width: 500px;
+		  margin-left: auto;
+		  margin-right: auto;
+		  background-color: #fff;
+		  padding: 30px;
+		  border-radius: 10px;
+		  box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+		}
+		.form-group-photo {
+		  position: relative;
+		  overflow: hidden;
+		  margin-top: 20px;
+		}
+		
+		.form-group-photo .btn {
+		  white-space: nowrap;
+		}
+	  </style>
+<title>Passengers an Autos and Transportation Category Bootstrap Responsive website Template | Contact :: w3layouts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Passengers Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
+	SmartPhone Compatible web template, free WebDesigns for Nokia, Samsung, LG, Sony Ericsson, Motorola web design" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- Custom Theme files -->
+<link href="static/css/bootstrap.css" type="text/css" rel="stylesheet" media="all">
+<link href="static/css/style.css" type="text/css" rel="stylesheet" media="all">  
+<link href="static/css/font-awesome.css" rel="stylesheet">		<!-- font-awesome icons -->  
+<!-- //Custom Theme files -->  
+<!-- web-fonts -->   
+<link href="//fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700" rel="stylesheet">
+<link href="//fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i" rel="stylesheet">
+<!-- //web-fonts -->
+ 
+
+<script type="text/javascript">
+    function nme(b2)
+{
+var k5=b2.length;
+var ch2=/([a-z])$/;
+if(ch2.test(b2)==false)
+{
+document.getElementById("np3").innerHTML="<font color='red'>*Only Alphabets*</font>";
+document.getElementById("mybutton").style.display="none";
+return false;
+}
+
+else
+{
+  document.getElementById("np3").innerHTML="";  
+  document.getElementById("mybutton").style.display="block";
+}
+}
+  
+  
+  
+    
+    function chkc(b2)
+{
+var k5=b2.length;
+var ch2=/([0-9])$/;
+if(ch2.test(b2)==false)
+{
+document.getElementById("o3").innerHTML="<font color='red'>*Only Numbers*</font>";
+document.getElementById("mybutton").style.display="none";
+
+return false;
+}
+else if(k5!=10)
+{
+document.getElementById("o3").innerHTML="<font color='red'>*Please Check Your Mobile Number*</font>";
+document.getElementById("mybutton").style.display="none";
+
+return false;
+}
+else
+{
+  
+  document.getElementById("o3").innerHTML=""; 
+  document.getElementById("mybutton").style.display="block"; 
+
+}
+}
+  
+ function chkp(c)
+{
+var s=document.getElementById("p10").value;
+
+if(s==c)
+{
+document.getElementById("p").innerHTML="<font color='Green'>*Password is Correct*</font>";
+document.getElementById("mybutton").style.display="none";
+return false;
+}
+else
+{
+document.getElementById("p").innerHTML="<font color='red'>*Verfy Password*</font>";
+document.getElementById("mybutton").style.display="block";
+}
+}
+
+
+
+
+function chknums(e)
+{
+  var x=e.which || e.keyCode;
+  if(x>=47 && x<=58)
+  {
+    return false;
+  }
+}
+
+
+function vem(a)  
+     {  
+          //var a = document.myform.email.value;  
+          var atposition = a.indexOf("@");  
+          var dotposition = a.lastIndexOf(".");  
+          if (atposition<1 || dotposition<atposition+2 || dotposition+2>=a.length) 
+          {  
+               document.getElementById("em").innerHTML="<font color='red'>*Please Check Your Email Address*</font>";
+               document.getElementById("mybutton").style.display="none"; 
+          }  
+          else
+{
+                document.getElementById("em").innerHTML="";  
+                document.getElementById("mybutton").style.display="block";
+}
+     }  
+    </script>
+	<script>
+					
+		function validatePassword() {
+		  const passwordField = document.getElementById("password");
+		  const passwordMessage = document.getElementById("passwordMessage");
+	
+		  // Define regular expressions for different criteria
+		  const hasUppercase = /[A-Z]/;
+		  const hasLowercase = /[a-z]/;
+		  const hasDigit = /[0-9]/;
+		  const hasSpecialCharacter = /[!@#$%^&*]/;
+	
+		  const password = passwordField.value;
+	
+		  // Check the minimum length
+		  if (password.length < 8) {
+			passwordMessage.textContent = "Password should be at least 8 characters long";
+			document.getElementById("mybutton").style.display="none";
+			return;
+		  }
+	
+		  // Check for uppercase letters
+		  if (!hasUppercase.test(password)) {
+			passwordMessage.textContent = "Password should contain at least one uppercase letter";
+			document.getElementById("mybutton").style.display="none";
+			return;
+		  }
+	
+		  // Check for lowercase letters
+		  if (!hasLowercase.test(password)) {
+			passwordMessage.textContent = "Password should contain at least one lowercase letter";
+			document.getElementById("mybutton").style.display="none";
+			return;
+		  }
+	
+		  // Check for numeric digits
+		  if (!hasDigit.test(password)) {
+			passwordMessage.textContent = "Password should contain at least one numeric digit";
+			document.getElementById("mybutton").style.display="none";
+			return;
+		  }
+	
+		  // Check for special characters
+		  if (!hasSpecialCharacter.test(password)) {
+			passwordMessage.textContent = "Password should contain at least one special character";
+			document.getElementById("mybutton").style.display="none";
+			return;
+		  }
+	
+		  // If all criteria are met, display a success message
+		  
+		  passwordMessage.textContent = "Password is valid!";
+		}
+	  
+					  </script>
+</head>
+<body> 
+	
+	{% if cat%}
+	  <script>alert("Registeration Complete")</script>
+	  {% else %}
+	  
+	  {% endif %}
+	<!-- banner -->
+	<div class="agileits-banner">
+		<div class="bnr-agileinfo"> 
+			<!-- navigation -->
+			<div class="top-nav w3-agiletop">
+				<div class="container">
+					<div class="navbar-header w3llogo">
+						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+							<span class="sr-only">Toggle navigation</span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+						</button>  
+						<h1><a href="static/index.html">Passengers</a></h1> 
+					</div>
+					<!-- Collect the nav links, forms, and other content for toggling -->
+					<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+						<div class="w3menu navbar-right">
+							<ul class="nav navbar">
+								<li><a href="home">Home</a></li>
+						<li><a href="register">Register</a></li>
+						<li><a href="login">Login</a></li>
+						<li><a href="agency">Agency</a></li>
+							</ul>
+						</div> 
+						<div class="clearfix"> </div>  
+					</div>
+				</div>	
+			</div>	
+			<!-- //navigation -->
+			<!-- banner-text -->
+			<div class="banner-text agileinfo about-bnrtext"> 
+				<div class="container">
+					<h2><a href="static/index.html">Home</a> / Register</h2> 
+				</div>
+			</div>
+			<!-- //banner-text -->   
+		</div>
+	</div>
+	<!-- //banner --> 
+	<!-- contact -->
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-6">
+				<img src="static/images/img4.jpg" class="custom-image" alt="Image">
+			  </div>
+		  <div class="col-md-6 offset-md-3 form-container">
+			<h2 class="text-center mb-4"><b>Registration Form</b></h2>
+			<form method="post" enctype="multipart/form-data">
+				{% csrf_token %}
+			  <div class="form-group">
+				<label for="name">Name</label>
+				<input type="text" required="" class="form-control" name="name" placeholder="Enter your name" required onkeyup="nme(this.value)" /><span id="np3"></span>
+			  </div>
+			  <div class="form-group">
+				<label for="age">Age</label>
+				<input type="number" class="form-control" name="age" placeholder="Enter your age" required>
+			  </div>
+			  <div class="form-group">
+				<label for="contact">Contact</label>
+				<input type="text" required="" pattern="[789][0-9]{9}" class="form-control" name="contact"required placeholder="Enter your contact number" onkeyup="chkc(this.value)" /><span id="o3"></span>
+			  </div>
+			  <div class="form-group">
+				<label for="email">Email address</label>
+				<input type="email" required="" class="form-control" name="email" aria-describedby="emailHelp" required placeholder="Enter email" onkeyup="vem(this.value)" /><span id="em"></span>
+				
+				
+				
+			  </div>
+			  <div class="form-group">
+				<label for="password">Password</label>
+				<input type="password" required="" class="form-control" name="password" placeholder="Password" required id="password" onkeyup="validatePassword()">
+				<p style="color: red" id="passwordMessage"></p>
+			  </div>
+
+			  
+			  <div class="form-group-photo">
+				<label for="photo">Upload Photo1</label>
+				<input type="file" class="form-control" required="" name="photo">
+				
+			  </div><br>
+			  <button type="submit" class="btn btn-primary btn-block">Submit</button>
+			</form>
+		  </div>
+		 
+		</div>
+
+	  </div><!-- //contact -->  
+	<!-- map -->
+
+
+
+
+
+
+	<!-- //footer --> 
+
+	<div class="footer w3-w3layouts">
+		<div class="container"> 
+			<div class="footer-agileinfo">
+				<div class="col-md-4 col-sm-4 footer-wthreegrid">
+					<h3>About Me</h3> 
+					<div class=" footerabt-w3text"> 
+						<p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi non nibh nec enim sollicitudin interdum. </p>
+						<div class="social-w3licon">
+							<a href="static/#" class="social-button twitter"><i class="fa fa-twitter"></i></a>
+							<a href="static/#" class="social-button facebook"><i class="fa fa-facebook"></i></a> 
+							<a href="static/#" class="social-button google"><i class="fa fa-google-plus"></i></a> 
+							<a href="static/#" class="social-button dribbble"><i class="fa fa-dribbble"></i></a> 
+						</div>  
+					</div>
+					<div class="clearfix"> </div>
+				</div>
+				<div class="col-md-4 col-sm-4 footer-wthreegrid">
+					<h3>Recent Posts</h3>
+					<ul>
+						<li><a href="static/#myModal" data-toggle="modal"><i class="fa fa-angle-right"></i>Vestibulum felis</a></li>
+						<li><a href="static/#myModal" data-toggle="modal"><i class="fa fa-angle-right"></i>Mauris at tellus</a></li>
+						<li><a href="static/#myModal" data-toggle="modal"><i class="fa fa-angle-right"></i>Donec ut lectus</a></li>
+						<li><a href="static/#myModal" data-toggle="modal"><i class="fa fa-angle-right"></i>Vitae interdum</a></li>
+					</ul>
+				</div>
+				<div class="col-md-4 col-sm-4 footer-wthreegrid footer-tags">
+					<h3>Tag Cloud</h3>
+					<ul>
+						<li><a href="agencyhome">Home</a></li>
+						
+						
+					</ul>
+				</div> 
+				<div class="clearfix"> </div>
+			</div>  
+		</div>
+	</div>
+	<div class="copy-right"> 
+		<div class="container">
+			<p>© 2024 Airline Review Management System. All rights reserved | Design by <a href="static/http://w3layouts.com"> Joshua, Prince , Farhana.</a></p>
+		</div> 
+	</div>
+	
+	<!-- //footer --> 
+	 
+	
+
+
+
+
+
+	
+	<!-- footer modal -->
+	<div class="modal about-modal w3-agileits fade" id="myModal" tabindex="-1" role="dialog">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>						
+				</div> 
+				<div class="modal-body">
+					<img src="static/images/img1.jpg" class="img-responsive" alt=""> 
+					<h5>Cras rutrum iaculis enim</h5>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras rutrum iaculis enim, non convallis felis mattis at. Donec fringilla lacus eu pretium rutrum. Cras aliquet congue ullamcorper. Etiam mattis eros eu ullamcorper volutpat. Proin ut dui a urna efficitur varius. uisque molestie cursus mi et congue consectetur adipiscing elit cras rutrum iaculis enim, Lorem ipsum dolor sit amet, non convallis felis mattis at. Maecenas sodales tortor ac ligula ultrices dictum et quis urna. Etiam pulvinar metus neque, eget porttitor massa vulputate. </p>
+				</div> 
+			</div>
+		</div>
+	</div>
+	<!-- //footer modal -->   
+	<!-- js --> 
+	<script src="static/js/jquery-2.2.3.min.js"></script> 
+	<script src="static/js/SmoothScroll.min.js"></script>
+	<script src="static/js/jarallax.js"></script> 
+	<script type="text/javascript">
+		/* init Jarallax */
+		$('.jarallax').jarallax({
+			speed: 0.5,
+			imgWidth: 1366,
+			imgHeight: 768
+		})
+	</script>  
+	<!-- //js -->  
+	<!-- start-smooth-scrolling --> 
+	<script type="text/javascript" src="static/js/move-top.js"></script>
+	<script type="text/javascript" src="static/js/easing.js"></script>	
+	
+	<!-- //smooth-scrolling-of-move-up -->  
+	<!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="static/js/bootstrap.js"></script>
+</body>
+</html>
